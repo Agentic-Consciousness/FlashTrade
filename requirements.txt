@@ -16,7 +16,7 @@ yfinance>=0.2.36
 ccxt>=4.2.0
 
 # Data processing
-pandas>=2.2.0
+pandas>=3.1.0
 numpy>=1.26.0
 
 # Backtesting — custom engine using pandas/numpy (no external framework)
