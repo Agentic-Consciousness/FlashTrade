@@ -14,7 +14,6 @@ redis>=5.0.1
 # Data feeds
 yfinance>=0.2.36
 ccxt>=4.2.0
-alpaca-trade-api>=3.0.0
 
 # Data processing
 pandas>=2.2.0
@@ -28,6 +27,8 @@ pydantic-settings>=2.1.0
 
 # HTTP client
 httpx>=0.26.0
+# Keep the requests transport above the September 2026 security floor.
+urllib3>=2.8.0,<3
 
 # AI recommendations
 anthropic>=0.40.0
