@@ -143,9 +143,11 @@ celery>=5.3.6
 redis>=5.0.1
 yfinance>=0.2.36
 ccxt>=4.2.0
-alpaca-trade-api>=3.0.0
+urllib3>=2.8.0,<3
 pandas>=2.2.0
 numpy>=1.26.0
 pydantic-settings>=2.1.0
 httpx>=0.26.0
 ```
+
+The Alpaca feed and execution adapters are placeholders. Before implementing them, choose an SDK compatible with the patched urllib3 range. The legacy Alpaca SDK requires urllib3 below 2.
