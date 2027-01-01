@@ -126,9 +126,9 @@ async def get_market_news():
         return {"error": str(e)}
 
 
-@router.post("/refresh-news")
+@router.post("/refresh-news", dependencies=[Depends(require_api_key)])
 async def refresh_news():
-    """Trigger immediate news refresh. No API key required."""
+    """Queue an immediate news refresh using the same authorization as recommendations."""
     from app.tasks.recommendation_tasks import generate_market_news
 
     if not settings.anthropic_api_key:
